@@ -34,7 +34,7 @@ dependencies {
   implementation("com.squareup.retrofit2:retrofit:3.0.0")
   implementation("com.squareup.retrofit2:converter-gson:3.0.0")
   implementation("com.squareup.okhttp3:okhttp:5.5.1")
-  implementation("org.asynchttpclient:async-http-client:3.0.14")
+  implementation("org.asynchttpclient:async-http-client:3.0.15")
 
   testImplementation("io.vertx:vertx-junit5")
   testImplementation(platform("org.junit:junit-bom:$junitVersion"))
