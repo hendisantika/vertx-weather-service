@@ -14,7 +14,7 @@ repositories {
   mavenCentral()
 }
 
-val vertxVersion = "5.2.4"
+val vertxVersion = "5.2.5"
 val junitVersion = "6.1.3"
 
 application {
